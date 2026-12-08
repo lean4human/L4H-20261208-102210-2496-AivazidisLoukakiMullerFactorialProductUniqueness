@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The smallest allowed index is 2, and its weight is 1/2. Indices 0 and 1 are excluded by the target hypotheses.",
+      "clause": "factorial-weight",
+      "conclusion": "The rational weight equals the source weight at every allowed argument.",
+      "definitions": "The definition is (n.factorial : ℚ) divided by (n : ℚ)^n.",
+      "dependencies": "The evaluation Gamma(n+1)=n! and the natural-to-rational embedding.",
+      "hypotheses": "Each index used in the products is an integer greater than one.",
+      "nonvacuity": "Allowed indices have strictly positive rational weights, including the concrete witness parameters.",
+      "quantifiers": "The same weight is applied to every parameter on both sides.",
+      "scope_and_credit": "The weight is the f of Aivazidis, Loukaki and Müller in Problem 5.6.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Every factor at an allowed index is strictly between 0 and 1, since the first factor in n! is 1 and every factor is at most n. Both empty products equal 1 and their parameter sets agree. Exactly one empty side cannot satisfy the product hypothesis. Allowing empty sets therefore preserves the positive-length question.",
+      "clause": "distinct-integer-parameters",
+      "conclusion": "Any two such parameter collections with equal products are subject to the stated conclusion.",
+      "definitions": "Passing from a pairwise-distinct list to its set preserves every entry with multiplicity one. Enumerating each finite set recovers such a list.",
+      "dependencies": "Mathlib Finset membership and exact natural-number comparison.",
+      "hypotheses": "The hypotheses enforce 1 < a on A and 1 < b on B. The type Finset enforces within-side distinctness.",
+      "nonvacuity": "Both sets in the fixed witness are nonempty and every listed integer is greater than one.",
+      "quantifiers": "The proposition is universal in both finite sets, their sizes and their entries.",
+      "scope_and_credit": "The journal and v2 support within-side distinctness. The TrureTuring witness also satisfies across-side distinctness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Identical parameter sets give equal products. Common parameters may appear on both sides and have positive factors.",
+      "clause": "equal-products-rearrangement",
+      "conclusion": "Set equality is equivalent to equality of list lengths and equality entry by entry under a permutation.",
+      "definitions": "Multiplication is exact in ℚ. The product over a finite set equals the product over any enumeration of it.",
+      "dependencies": "Commutativity of rational multiplication, and injectivity of its embedding in ℝ.",
+      "hypotheses": "The only additional premise is equality of the products of factorialWeight.",
+      "nonvacuity": "The fixed counterexample consists of two disjoint 18-element sets of integers greater than one with exactly equal rational products. It also refutes a reading that requires distinctness across the two sides and the earlier v1 reading allowing repeated parameters.",
+      "quantifiers": "For every admitted ordered pair of parameter sets, equality of the commutative products implies set equality.",
+      "scope_and_credit": "Stefanos Aivazidis, Maria Loukaki and Thomas W. Müller posed this question. Problem 12.6 of arXiv v1 is the earlier wording. The distinctness qualifier appears in arXiv v2 and in the journal. Haobo Ma and Wenlin Zhang supply the later TrureTuring refutation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7f0b8f910eeb7e46c9087757ef4e3dfd811f9e62fe23e12d7ff5022c159e3a07",
+  "repository": "lean4human/L4H-20261208-102210-2496-AivazidisLoukakiMullerFactorialProductUniqueness",
+  "reviewer_operation": "site-review-msTwzYE3z7tCEDa8g6c-gBV9EKrPbVWN3TCMEkpdT-o",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen statement has the same weight, parameter domain, product equality and rearrangement conclusion as the fixed Problem 5.6. Passing to finite sets drops only the ordering of each distinct list. The same positive integer factors can be multiplied in ℚ since equality is preserved and reflected upon embedding into ℝ. The source Theorem 4.6 permits a distinct-prime side as a separate premise. The later disproof covers the full quantified claim.",
+  "source_digest": "fdd6c8d0f7e1327b6a7d9380d21ac1f7f653b7957234ca95bb542fb9687fe579",
+  "target_id": "proposition"
+}
