@@ -24,6 +24,30 @@
           "value": "这些因子出现在公共横截概率的计算公式中。将定理 4.6 的互异素数条件推广到大于一的互异整数后，本题问能否从乘积恢复这些整数参数。"
         }
       },
+      "review": {
+        "boundary_cases": "Every factor at an allowed index is strictly between 0 and 1, since the first factor in n! is 1 and every factor is at most n. Both empty products equal 1 and their parameter sets agree. Exactly one empty side cannot satisfy the product hypothesis. Allowing empty sets therefore preserves the positive-length question.",
+        "correspondence": {
+          "conclusion": "The conclusion asks for the same number of parameters and equality of each parameter after reordering. Equality of the two finite sets expresses both requirements.",
+          "correspondence": "The entries greater than one identify with natural numbers. Pairwise-distinct finite lists modulo reordering identify with finite sets. The rational embedding into the reals is injective and preserves the products of the weights.",
+          "definitions": "For each integer n > 1, Gamma(n+1)=n! and n^n is positive. The Lean function factorialWeight uses their quotient in ℚ.",
+          "hypotheses": "Two finite lists of integers greater than one have distinct entries within each list and equal factorial-weight products. Finset membership and the two greater-than-one conditions encode the list domains.",
+          "reviewer": "site-review-msTwzYE3z7tCEDa8g6c-gBV9EKrPbVWN3TCMEkpdT-o",
+          "scope": "The registered proposition quantifies over both sets without size constraints and expresses the affirmative assertion of Problem 5.6. Theorem 4.6 uses a distinct-prime side. Problems 5.2 and 5.3 address separate group probability relations.",
+          "source_statement": "arXiv:2209.00986v2, §5, Problem 5.6, p. 37. Journal of Group Theory 27(6) (2024), §5, Problem 5.6, printed p. 1281, DOI 10.1515/jgth-2024-0030."
+        },
+        "dependencies": "The gamma function at positive integer arguments gives factorials. Mathlib supplies natural factorials, rational arithmetic and commutative finite products.",
+        "domains": "Finite sets of natural numbers with members at least two, and products of their exact rational weights.",
+        "evidence": {
+          "audit_sha256": "9c3b3fa45fc5e814ea5899c3696d624eae727277f3779f1a25a6a5d19718f2bd",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7f0b8f910eeb7e46c9087757ef4e3dfd811f9e62fe23e12d7ff5022c159e3a07"
+        },
+        "nonvacuity": "The fixed counterexample consists of two disjoint 18-element sets of integers greater than one with exactly equal rational products. It also refutes a reading that requires distinctness across the two sides and the earlier v1 reading allowing repeated parameters.",
+        "preparer": "site-publication-46b3bb13d6509b24c876a5b7e5ced69c67843352",
+        "reviewer": "site-review-msTwzYE3z7tCEDa8g6c-gBV9EKrPbVWN3TCMEkpdT-o",
+        "source_sha256": "fdd6c8d0f7e1327b6a7d9380d21ac1f7f653b7957234ca95bb542fb9687fe579",
+        "target_digest": "72a6ca25c43f4626c3b6415c2c633d0d7f60d0b534a117912a851624578dc52b"
+      },
       "source": {
         "authors": [
           "Stefanos Aivazidis",
@@ -36,7 +60,7 @@
         "revision": "46b3bb13d6509b24c876a5b7e5ced69c67843352",
         "sha256": "fdd6c8d0f7e1327b6a7d9380d21ac1f7f653b7957234ca95bb542fb9687fe579"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "72a6ca25c43f4626c3b6415c2c633d0d7f60d0b534a117912a851624578dc52b"
     }
   }
