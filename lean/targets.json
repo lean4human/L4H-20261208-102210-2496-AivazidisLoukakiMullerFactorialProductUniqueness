@@ -9,5 +9,35 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-102210-2496-AivazidisLoukakiMullerFactorialProductUniqueness",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each integer $n>1$, set $f(n)=\\Gamma(n+1)/n^n=n!/n^n$. Let $t_1,\\dots,t_r$ and $u_1,\\dots,u_s$ be two finite lists of integers greater than $1$, with pairwise distinct entries within each list. Suppose their products are equal:\n\n$$\\prod_{i=1}^{r} f(t_i)=\\prod_{j=1}^{s} f(u_j).$$\n\nMust $r=s$ and $t_i=u_i$ for every $i$ after reordering?",
+          "title": "Factorial-product uniqueness (Aivazidis–Loukaki–Müller Problem 5.6)",
+          "value": "The factors occur in the common-transversal probability formula. The question asks whether the product recovers its integer parameters when the distinct-prime hypothesis of Theorem 4.6 is replaced by distinct integers greater than one."
+        },
+        "zh": {
+          "statement": "对每个整数 $n>1$，令 $f(n)=\\Gamma(n+1)/n^n=n!/n^n$。设 $t_1,\\dots,t_r$ 和 $u_1,\\dots,u_s$ 是两个有限整数列，每个整数都大于 $1$，且同一列中的元素两两不同。设两列对应的乘积相等。\n\n$$\\prod_{i=1}^{r} f(t_i)=\\prod_{j=1}^{s} f(u_j).$$\n\n是否必有 $r=s$，且适当重排后对每个 $i$ 都有 $t_i=u_i$？",
+          "title": "阶乘权重乘积的唯一性（Aivazidis、Loukaki 与 Müller 问题 5.6）",
+          "value": "这些因子出现在公共横截概率的计算公式中。将定理 4.6 的互异素数条件推广到大于一的互异整数后，本题问能否从乘积恢复这些整数参数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Stefanos Aivazidis",
+          "Maria Loukaki",
+          "Thomas W. Müller"
+        ],
+        "locator": "arXiv:2209.00986v2, §5, Problem 5.6, p. 37 (PDF page 37). Journal of Group Theory 27(6) (2024), §5, Problem 5.6, printed p. 1281. Journal PDF page 49 in the Deutsche Nationalbibliothek copy.",
+        "path": "README.md",
+        "prior_credit": "Stefanos Aivazidis, Maria Loukaki, and Thomas W. Müller posed Problem 5.6. Haobo Ma and Wenlin Zhang give a TrureTuring refutation using two disjoint eighteen-element sets with equal rational products. The pinned Lean declaration is D5.S3.FiniteGroups.FactorialProductNonunique.result.",
+        "revision": "46b3bb13d6509b24c876a5b7e5ced69c67843352",
+        "sha256": "fdd6c8d0f7e1327b6a7d9380d21ac1f7f653b7957234ca95bb542fb9687fe579"
+      },
+      "state": "preparing",
+      "target_digest": "72a6ca25c43f4626c3b6415c2c633d0d7f60d0b534a117912a851624578dc52b"
+    }
+  }
 }
